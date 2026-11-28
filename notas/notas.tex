@@ -52,6 +52,8 @@
 \usepackage[spanish,nameinlink,noabbrev]{cleveref}
 \hypersetup{pdftitle={Notas de teoría cuántica de campos}}
 
+\linespread{1.4}
+
 \title{Notas de teoría cuántica de campos}
 \author{}
 \date{}
@@ -116,5 +118,46 @@ perturbativos, indicando, cuando corresponda, el orden del cálculo y el
 régimen de escalas o acoplamientos en que puede utilizarse. Las convenciones
 y las hipótesis comunes se declararán una sola vez; las condiciones
 adicionales se indicarán junto al resultado que las necesite.
+
+\chapter{Preliminares y convenciones}
+
+Vamos a construir nuestras teorías en el espacio de Minkowski con un tensor métrico de signatura $(-,+,+,+)$. Una teoría de campos clásica relativista está definida por una función lagrangiana $\mathcal{L}$ como por ejemplo
+\[
+\mathcal{L} = \frac{1}{2} \partial_{\mu} \phi \cdot \partial^{\mu} \phi - \frac{m^2}{2} \phi^2,
+\]
+donde $\phi(x)$ es un campo escalar real y $x = (x^0, x^1, x^2, x^3)$ es un 4-vector. La función lagrangiana permite definir el operador acción
+\[
+S(\phi) = \int \mathcal{L}(\partial_{\mu}\phi, \phi) d^4x.
+\]
+Aquí $d^4x$ es el elemento de volumen $dx^0 dx^1 dx^2 dx^3$. La solución al problema de mínima acción viene dada por las ecuaciones Euler-Lagrange
+\[
+\partial_{\mu} \Big ( \frac{\partial\mathcal{L}}{\partial(\partial_{\mu} \phi)} \Big) = \frac{\partial\mathcal{L}}{\partial\phi} 
+\]
+que en este caso llevan a la ecuación de Klein-Gordon
+\begin{equation}\label{eq:klein_gordon}
+\Box \phi = m^2 \phi,
+\end{equation}
+donde $\Box$ denota el dalembertiano $-\partial^2_0 + \partial^2_1 + \partial^2_2 + \partial^2_3$.  
+
+Una forma de solucionar esta ecuación es tomar la transformada de Fourier espacial a ambos lados de la ecuación. Definimos la transformada de la siguiente forma:
+\[
+\big [\mathcal{F} f \big ] (\mathbf{p}) = \hat f(\mathbf{p}) = \int_{\mathbb{R}^3} e^{- i \mathbf{p} \cdot \mathbf{x}} f(\mathbf{x}) \frac{d^3 \mathbf{x}}{(2\pi)^{3/2}}.
+\]
+Usando la propiedad  $\big [\mathcal{F}\partial_{x^i}f \big ] (\mathbf{p}) = i p^i \big [\mathcal{F}f \big ] (\mathbf{p})$ obtenemos
+\[
+- \partial^2_t \hat \phi -  |\mathbf{p}|^2 \hat \phi = m^2 \hat \phi
+\]
+de donde,
+\[
+\hat \phi(t, \mathbf{p}) = a_+(\mathbf{p}) e^{+i \sqrt{|\mathbf{p}|^2 + m^2}t} + a_-(\mathbf{p}) e^{-i \sqrt{|\mathbf{p}|^2 + m^2}t}.
+\]
+Ahora recuperamos la solución en $\mathbf{x}$, con
+\[
+\phi(t, \mathbf{x}) = \int_{\mathbb{R}^3} e^{i \mathbf{p} \cdot \mathbf{x}} \Big \{ a_+(\mathbf{p}) e^{+i \sqrt{|\mathbf{p}|^2 + m^2}t} + a_-(\mathbf{p}) e^{-i \sqrt{|\mathbf{p}|^2 + m^2}t} \Big \} \frac{d^3 \mathbf{p}}{(2\pi)^{3/2}}.
+\]
+La solución consiste en una superposición de ondas planas que se mueven con velocidad de fase
+\[
+\frac{\partial }{\partial \mathbf{p}}\Big ( \pm \sqrt{|\mathbf{p}|^2 + m^2} \Big ) = \pm\frac{\mathbf{p}}{\sqrt{|\mathbf{p}|^2 + m^2}}.
+\] 
 
 \end{document}
