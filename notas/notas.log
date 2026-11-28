@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.5)  25 NOV 2026 20:02
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.5)  28 NOV 2026 20:18
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -607,9 +607,9 @@ Cap\'{\i }tulo 2.
 [3
 
 {C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}{C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc}]
-LaTeX Info: Redefining \. on input line 163.
-LaTeX Info: Redefining \% on input line 163.
-Package cleveref Info: loaded `spanish' language definitions on input line 163.
+LaTeX Info: Redefining \. on input line 177.
+LaTeX Info: Redefining \% on input line 177.
+Package cleveref Info: loaded `spanish' language definitions on input line 177.
  [4] (notas.aux
 LaTeX Info: Redefining \. on input line 8.
 LaTeX Info: Redefining \% on input line 8.
@@ -623,15 +623,15 @@ Package rerunfilecheck Info: File `notas.out' has not changed.
 (rerunfilecheck)             Checksum: DD26E06B072EB13D0AB344D4A18E6B7A;290.
  ) 
 Here is how much of TeX's memory you used:
- 17017 strings out of 467871
- 285246 string characters out of 5414020
+ 17019 strings out of 467871
+ 285266 string characters out of 5414020
  794138 words of memory out of 5000000
  45575 multiletter control sequences out of 15000+600000
- 673276 words of font info for 111 fonts, out of 8000000 for 9000
+ 673359 words of font info for 112 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,6n,79p,1027b,667s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx8.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi6.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmro10.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy8.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msam10.pfb><C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on notas.pdf (4 pages, 243524 bytes).
+Output written on notas.pdf (4 pages, 246371 bytes).
 PDF statistics:
  130 PDF objects out of 1000 (max. 8388607)
  16 named destinations out of 1000 (max. 500000)

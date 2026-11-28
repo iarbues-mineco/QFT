@@ -160,4 +160,18 @@ La solución consiste en una superposición de ondas planas que se mueven con ve
 \frac{\partial }{\partial \mathbf{p}}\Big ( \pm \sqrt{|\mathbf{p}|^2 + m^2} \Big ) = \pm\frac{\mathbf{p}}{\sqrt{|\mathbf{p}|^2 + m^2}}.
 \] 
 
+Sobre la capa de masa $p^0 = \sqrt {m^2 + | \mathbf{p}|^2}$, una transformación de Lorentz tiene el efecto de $d^3 p' = ({p^0}'/p^0) d^3p$. Por tanto, podemos reescribir el campo como
+\[
+\phi(x) = \int_{\mathbb{R}^3} \Big \{ e^{i p \cdot x} A_+(\mathbf{p}) + A_-(\mathbf{p}) e^{-i p \cdot x} \Big \} \frac{d^3 \mathbf{p}}{p^0(2\pi)^{3/2}},
+\]
+donde
+\[
+A_+(\mathbf{p}) = p^0 \cdot a_-(\mathbf{p}) \qquad A_-(\mathbf{p}) = p^0 \cdot a_+(-\mathbf{p}),
+\]
+de forma que el elemento de volumen en la última integral es un invariante de Lorentz y las funciones $A_+$ y $A_-$ satisfacen $A_-(\mathbf{p}) = A_+(\mathbf{p})^*$ y se transforman como
+\[
+A_{\pm}'(\mathbf{p}') = A_{\pm}(\mathbf{p}), 
+\]
+con $p'=\Lambda p$ y $\phi'(x)=\phi(\Lambda^{-1}x)$.
+
 \end{document}
