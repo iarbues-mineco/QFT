@@ -119,9 +119,17 @@ régimen de escalas o acoplamientos en que puede utilizarse. Las convenciones
 y las hipótesis comunes se declararán una sola vez; las condiciones
 adicionales se indicarán junto al resultado que las necesite.
 
-\chapter{Preliminares y convenciones}
+\chapter{Preliminares: teoría clásica de campos}
 
-Vamos a construir nuestras teorías en el espacio de Minkowski con un tensor métrico de signatura $(-,+,+,+)$. Una teoría de campos clásica relativista está definida por una función lagrangiana $\mathcal{L}$ como por ejemplo
+Vamos a construir nuestras teorías en el espacio de Minkowski con un tensor métrico de signatura $(-,+,+,+)$.
+
+\section{Mecánica lagrangiana y ecuaciones de Euler-Lagrange}
+
+\section{Formulación hamiltoniana}
+
+\section{Ejemplo: Klein-Gordon}
+
+Una teoría de campos clásica relativista puede venir definida por una función lagrangiana $\mathcal{L}$ como por ejemplo
 \[
 \mathcal{L} = \frac{1}{2} \partial_{\mu} \phi \cdot \partial^{\mu} \phi - \frac{m^2}{2} \phi^2,
 \]
@@ -144,9 +152,9 @@ Una forma de solucionar esta ecuación es tomar la transformada de Fourier espac
 \big [\mathcal{F} f \big ] (\mathbf{p}) = \hat f(\mathbf{p}) = \int_{\mathbb{R}^3} e^{- i \mathbf{p} \cdot \mathbf{x}} f(\mathbf{x}) \frac{d^3 \mathbf{x}}{(2\pi)^{3/2}}.
 \]
 Usando la propiedad  $\big [\mathcal{F}\partial_{x^i}f \big ] (\mathbf{p}) = i p^i \big [\mathcal{F}f \big ] (\mathbf{p})$ obtenemos
-\[
-- \partial^2_t \hat \phi -  |\mathbf{p}|^2 \hat \phi = m^2 \hat \phi
-\]
+\begin{equation}\label{eq:osc_clasico}
+\partial^2_t \hat \phi = - |\mathbf{p}|^2 \hat \phi - m^2 \hat \phi
+\end{equation}
 de donde,
 \[
 \hat \phi(t, \mathbf{p}) = a_+(\mathbf{p}) e^{+i \sqrt{|\mathbf{p}|^2 + m^2}t} + a_-(\mathbf{p}) e^{-i \sqrt{|\mathbf{p}|^2 + m^2}t}.
@@ -173,5 +181,17 @@ de forma que el elemento de volumen en la última integral es un invariante de L
 A_{\pm}'(\mathbf{p}') = A_{\pm}(\mathbf{p}), 
 \]
 con $p'=\Lambda p$ y $\phi'(x)=\phi(\Lambda^{-1}x)$.
+
+\chapter{Preliminares: mecánica cuántica}
+
+
+\chapter{Cuantización canónica}
+
+Una forma tradicional de proceder es tomar la ecuación (\ref{eq:osc_clasico}), que se puede interpretar como un oscilador armónico para cada valor de $\mathbf{p}$ con una constante elástica $|\mathbf{p}|^2 + m^2$ y transformarlo en un oscilador cuántico.
+
+\section{Oscilador armónico cuántico}
+
+Un oscilador clásico $\ddot{x} = - k F(x)$ se cuantiza sustituyendo el estado determinista $x$ por una función de onda $\phi(x)$.
+
 
 \end{document}
