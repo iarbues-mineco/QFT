@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1795968422.93498 "c:/REPLICATION/QFT/notas/notas.tex" "notas.pdf" "notas" 1795968424.47716 0
+["pdflatex"] 1796063643.91925 "c:/REPLICATION/QFT/notas/notas.tex" "notas.pdf" "notas" 1796063645.65323 0
   "C:/Users/ignacio.arbues/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1795372570 82129 ed11aafa2847784de4ed722ed9a1b9d5 ""
   "C:/Users/ignacio.arbues/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1793871546 13337843 8410cdd6876ce50821ccd856e6dbdd74 ""
   "C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc" 1256929440 2375 baa924870cfb487815765f9094cf3728 ""
@@ -131,10 +131,10 @@
   "C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/tex/latex/tools/calc.sty" 1761901070 10374 2ffd4f27c7f90b8a300608069537743c ""
   "C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/ignacio.arbues/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
-  "c:/REPLICATION/QFT/notas/notas.tex" 1795968420 8739 9bb2902a347bd4d4c4a3b4576ed1968e ""
-  "notas.aux" 1795968424 1926 fc3c0acf88cbc2e5124f7a9ba7d3d706 "pdflatex"
-  "notas.out" 1795968424 1594 1932a3015bb88733acd990932e822507 "pdflatex"
-  "notas.tex" 1795968420 8739 9bb2902a347bd4d4c4a3b4576ed1968e ""
+  "c:/REPLICATION/QFT/notas/notas.tex" 1796063639 11403 fa93e025590ef33e033b69ad147eedf3 ""
+  "notas.aux" 1796063645 2109 6d524d16264185b93bfc5dca6269ec0c "pdflatex"
+  "notas.out" 1796063645 1594 1932a3015bb88733acd990932e822507 "pdflatex"
+  "notas.tex" 1796063639 11403 fa93e025590ef33e033b69ad147eedf3 ""
   (generated)
   "notas.aux"
   "notas.log"

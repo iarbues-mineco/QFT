@@ -68,9 +68,11 @@ La siguiente estructura es tentativa y podrá ajustarse a medida que avance
 la escritura:
 
 \begin{enumerate}
-    \item \textbf{Preliminares y convenciones.}
-    Repaso de la teoría clásica de campos, simetrías y teorema de Noether.
-    Convenciones relativistas, unidades y notación.
+    \item \textbf{Preliminares: teoría clásica de campos.}
+    Repaso de la teoría clásica de campos, simetrías y teorema de Noether. Convenciones relativistas, unidades y notación.
+
+    \item \textbf{Preliminares: mecánica cuántica.}
+    Ecuación de Schrödinges, observables, etc.
 
     \item \textbf{Formalismo canónico.}
     Cuantización del campo escalar libre, espacio de Fock, operadores de
@@ -121,11 +123,34 @@ adicionales se indicarán junto al resultado que las necesite.
 
 \chapter{Preliminares: teoría clásica de campos}
 
-Vamos a construir nuestras teorías en el espacio de Minkowski con un tensor métrico de signatura $(-,+,+,+)$.
+Vamos a construir nuestras teorías en el espacio de Minkowski con un tensor métrico $g_{\mu\nu}$ de signatura $(-,+,+,+)$.
+
+Usaremos la convención de suma de Einstein. Cuando un índice aparece dos veces en un mismo término, una arriba y otra abajo, se suma sobre todos sus valores. Por ejemplo, $A_{\mu}B^{\mu}=\sum_{\mu=0}^{3} A_{\mu}B^{\mu}$. Para bajar un índice contraemos con la métrica, $A_{\mu}=g_{\mu\nu}A^{\nu}$, y para subirlo contraemos con la métrica inversa, $A^{\mu}=g^{\mu\nu}A_{\nu}$. En coordenadas cartesianas de Minkowski, con la signatura elegida, $A_0=-A^0$ y $A_i=A^i$ para $i=1,2,3$.
+
+Vamos a usar $x, p, \ldots$ para 4-vectores y $\mathbf{x}, \mathbf{p}, \ldots$ para 3-vectores. Las componentes de los 4-vectores las denotaremos como $x^{\mu}$ con $\mu = 0, 1, 2, 3$ y las de los 3-vectores como $x^i$, con $i = 1, 2, 3$. En general, $x^0 = t$ y $p^0 = E$. 
 
 \section{Mecánica lagrangiana y ecuaciones de Euler-Lagrange}
 
+Una forma de describir la dinámica de los campos es extender el método de la función lagrangiana a los medios continuos. Por simplicidad, describimos el método con un campo escalar, pero se puede extender sin problemas a un conjunto de campos tensoriales. Si este está representado por una función del espacio-tiempo $\phi(x)$, la lagrangiana será una función $\mathcal{L}(\partial_{\mu} \phi, \phi, x)$ y las soluciones físicas serán las que satisfagan el principio de mínima acción, es decir, que hagan mínima
+\[
+S(\phi) = \int_{\mathbb{R}^4} \mathcal{L}(\partial_{\mu} \phi, \phi, x) d^4 x,
+\] 
+dentro de las posibles configuraciones con los valores del campo en los extremos (en general, en el infinito) fijas. La derivada de Fréchet de la acción se puede obtener con una expansión de primer orden sustituyendo $\phi(x)$ por $\phi(x) + \epsilon(x)$ 
+ \[
+S(\phi + \epsilon) - S(\phi) \approx \int_{\mathbb{R}^4} \Bigg\{ \frac{\partial \mathcal{L}}{\partial \big(\partial_{\mu} \phi(x) \big)} \partial_{\mu} \epsilon(x) + \frac{\partial \mathcal{L}}{\partial \phi(x)} \epsilon(x) \Bigg \} d^4x.
+\] 
+Ahora, usando que los valores en los extremos están fijos e integrando por partes, obtenemos
+\[
+S(\phi + \epsilon) - S(\phi) \approx \int_{\mathbb{R}^4} \Bigg\{ -\partial_{\mu} \frac{\partial \mathcal{L}}{\partial \big(\partial_{\mu} \phi(x) \big)} + \frac{\partial \mathcal{L}}{\partial \phi(x)}  \Bigg \}\epsilon(x) d^4x.
+\]
+Por tanto, para que se cumpla la condición de optimalidad de primer orden tiene que darse la 
+\begin{equation}\label{eq:euler_lagrange}
+\partial_{\mu} \frac{\partial \mathcal{L}}{\partial \big(\partial_{\mu} \phi(x) \big)} = \frac{\partial \mathcal{L}}{\partial \phi(x)}.
+\end{equation}
+
 \section{Formulación hamiltoniana}
+
+[PENDIENTE]
 
 \section{Ejemplo: Klein-Gordon}
 
