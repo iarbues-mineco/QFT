@@ -150,13 +150,36 @@ Por tanto, para que se cumpla la condición de optimalidad de primer orden tiene
 
 \section{Formulación hamiltoniana}
 
-[PENDIENTE]
+Una formulación equivalente se puede hacer a partir del hamiltoniano. El estado del sistema en un tiempo $t$ es $\mathbf{x}\mapsto (\phi(t, \mathbf{x}),\dot\phi(t, \mathbf{x}))$. Para cada valor de $\mathbf{x}$, definimos el momento conjugado como
+\[
+\pi(t, \mathbf{x}) = \frac{\partial \mathcal{L}}{\partial (\partial_0 \phi(t, \mathbf{x}))}.
+\]
+Si esta relación se puede invertir como $\partial_0 \phi = v(\pi, \phi, \partial_i \phi)$, entonces podemos construir la transformada de Legendre como
+\[
+\mathcal{H}(\pi, \phi, \partial_i \phi, t, \mathbf{x}) := \pi(t, \mathbf{x}) v(\pi, \phi, \partial_i \phi) - \mathcal{L}(v(\pi, \phi, \partial_i \phi), \partial_i \phi, \phi, t, \mathbf{x}).
+\]
+Se puede comprobar que si la transformada de Legendre es invertible, las ecuaciones de Hamilton
+\begin{align*}
+\frac{d}{dt} \phi(t, \mathbf{x}) & = \frac{\delta \mathcal{H} }{\delta \pi(t, \mathbf{x})} \\
+\frac{d}{dt} \pi(t, \mathbf{x}) & = - \frac{\delta \mathcal{H} }{\delta \phi(t, \mathbf{x})}, 
+\end{align*}
+donde $\delta/\delta \phi(t, \mathbf{x})$ y $\delta/\delta \pi(t, \mathbf{x})$ es una notación que indica que se está diferenciando también a través de la dependencia de $\partial_i \phi$ respecto a $\phi$.
+
+Para funcionales suficientemente regulares $F$ y $G$, se define el corchete de Poisson como
+\[
+\{F, G\} = \int d^3 \mathbf{x} \Bigg \{ \frac{\delta F}{\delta \phi(t, \mathbf{x})} \frac{\delta G}{\delta \pi(t, \mathbf{x})} - \frac{\delta G}{\delta \phi(t, \mathbf{x})} \frac{\delta F}{\delta \pi(t, \mathbf{x})}\Bigg \},
+\]
+que es la varición de $F$ en el flujo generado por $G$ en el espacio de fases. Cuando $G=H$, el corchete $\{F, H\}$ representa la variación temporal de $F$ evaluado en una solución física, de modo que
+\[
+\frac{dF}{dt} = \{F, H\} + \frac{\partial F}{\partial t}.
+\]
+
 
 \section{Ejemplo: Klein-Gordon}
 
 Una teoría de campos clásica relativista puede venir definida por una función lagrangiana $\mathcal{L}$ como por ejemplo
 \[
-\mathcal{L} = \frac{1}{2} \partial_{\mu} \phi \cdot \partial^{\mu} \phi - \frac{m^2}{2} \phi^2,
+\mathcal{L} = \frac{1}{2} \partial_{\mu} \phi \cdot \partial^{\mu} \phi + \frac{m^2}{2} \phi^2,
 \]
 donde $\phi(x)$ es un campo escalar real y $x = (x^0, x^1, x^2, x^3)$ es un 4-vector. La función lagrangiana permite definir el operador acción
 \[

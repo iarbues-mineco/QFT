@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revisión de notas de QFT"
+  short_description: "Revisa cálculos, hipótesis y ámbito de validez en QFT"
+  default_prompt: "Usa $revisar-qft para revisar este bloque de notas, comprobando los cálculos, las hipótesis y el ámbito de validez de sus resultados."
