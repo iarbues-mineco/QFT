@@ -186,11 +186,17 @@ Supongamos que $F$ es un funcional definido en $q_i$ y $p_i$. Su variación con 
 \]
 Denotamos esta operación como $\{F, H\}$ y podemos considerarla para dos operadores cualesquiera $F$ y $G$. Estos son los llamados corchetes de Poisson.
 
-Ahora vamos a considerar la expresión de (\ref{eq:accion}) pero como función de los extremos $(t_0, \mathbf{q}_0)$ y $(t_1, \mathbf{q}_1)$, es decir
+Ahora, fijando el extremo inicial $(t_0, \mathbf{q}_0)$ vamos a considerar la expresión de (\ref{eq:accion}) como función del extremo final $(t^*, \mathbf{q}^*)$, es decir
 \[
-S(t_0, \mathbf{q}_0; t_1, \mathbf{q}_1) : = \int_{t_0}^{t_1} L(\mathbf{q}(t),\dot{\mathbf{q}}(t))dt
+S(t^*, \mathbf{q}^*) : = \int_{t_0}^{t^*} L(\mathbf{q}(t),\dot{\mathbf{q}}(t))dt
 \]
-siendo $\mathbf{q}(\cdot)$ tal que $\mathbf{q}(t_0) =  \mathbf{q}_0$ y $\mathbf{q}(t_1) = \mathbf{q}_1$. 
+siendo $\mathbf{q}(\cdot)$ tal que $\mathbf{q}(t_0) =  \mathbf{q}_0$ y $\mathbf{q}(t^*) = \mathbf{q}^*$. Esta es la función principal de Hamilton. Podemos obtener sus derivadas como
+\begin{align*}
+\frac{\partial S}{\partial t^*} = \int_{t_0}^{t^*} \sum_i \Bigg ( \frac{\partial L}{\partial q_i}\frac{\partial q_i(s)}{\partial t^*} + \frac{\partial L}{\partial \dot q_i}\frac{\partial \dot q_i(s)}{\partial t^*} \Bigg) ds = \int_{t_0}^{t^*} \sum_i \Bigg ( \frac{\partial L}{\partial q_i}\frac{\partial q_i(s)}{\partial t^*} -\frac{d}{ds} \frac{\partial L}{\partial \dot q_i}\frac{\partial q_i(s)}{\partial t^*} \Bigg) ds = \\
+ L + \sum_i \left. \frac{\partial L}{\partial \dot q_i} \frac{\partial q_i(s)}{\partial t^*} \right|^{t^*}_{t_0} = L + \sum_i \left. p_i \frac{\partial q_i(s)}{\partial t^*} \right|^{t^*}_{t_0} = L - \sum_i p_i \dot q_i = - H.
+\end{align*}
+En la penúltima igualdad usamos que al diferenciar 
+
 
 
 \chapter{Preliminares: teoría clásica de campos}
