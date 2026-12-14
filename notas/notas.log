@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.22)  9 DEC 2026 10:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.22)  14 DEC 2026 17:21
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -609,24 +609,32 @@ Cap\'{\i }tulo 2.
 [3
 
 {C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc}]
-LaTeX Info: Redefining \. on input line 183.
-LaTeX Info: Redefining \% on input line 183.
-Package cleveref Info: loaded `spanish' language definitions on input line 183.
+LaTeX Info: Redefining \. on input line 196.
+LaTeX Info: Redefining \% on input line 196.
+Package cleveref Info: loaded `spanish' language definitions on input line 196.
  [4]
-LaTeX Info: Redefining \. on input line 230.
-LaTeX Info: Redefining \% on input line 230.
-Package cleveref Info: loaded `spanish' language definitions on input line 230.
- [5]
-LaTeX Info: Redefining \. on input line 233.
-LaTeX Info: Redefining \% on input line 233.
-Package cleveref Info: loaded `spanish' language definitions on input line 233.
- [6]
 Cap\'{\i }tulo 3.
-[7
+[5
 
 ]
+LaTeX Info: Redefining \. on input line 255.
+LaTeX Info: Redefining \% on input line 255.
+Package cleveref Info: loaded `spanish' language definitions on input line 255.
+ [6]
+LaTeX Info: Redefining \. on input line 302.
+LaTeX Info: Redefining \% on input line 302.
+Package cleveref Info: loaded `spanish' language definitions on input line 302.
+ [7]
+LaTeX Info: Redefining \. on input line 305.
+LaTeX Info: Redefining \% on input line 305.
+Package cleveref Info: loaded `spanish' language definitions on input line 305.
+ [8]
 Cap\'{\i }tulo 4.
-[8
+[9
+
+]
+Cap\'{\i }tulo 5.
+[10
 
 ] (notas.aux
 LaTeX Info: Redefining \. on input line 8.
@@ -638,20 +646,20 @@ LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
  ***********
 Package rerunfilecheck Info: File `notas.out' has not changed.
-(rerunfilecheck)             Checksum: 1932A3015BB88733ACD990932E822507;1594.
+(rerunfilecheck)             Checksum: 5EB1D23E3243174A771B61A5E1469D4F;2156.
  ) 
 Here is how much of TeX's memory you used:
- 17519 strings out of 467310
- 291247 string characters out of 5412907
+ 17559 strings out of 467310
+ 291811 string characters out of 5412907
  809619 words of memory out of 5000000
- 46561 multiletter control sequences out of 15000+600000
- 681855 words of font info for 134 fonts, out of 8000000 for 9000
+ 46580 multiletter control sequences out of 15000+600000
+ 682279 words of font info for 139 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 74i,9n,79p,1026b,703s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 74i,11n,79p,1026b,703s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmro10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/symbols/msam10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on notas.pdf (8 pages, 268997 bytes).
+Output written on notas.pdf (10 pages, 281504 bytes).
 PDF statistics:
- 178 PDF objects out of 1000 (max. 8388607)
- 29 named destinations out of 1000 (max. 500000)
- 28737 words of extra memory for PDF output out of 29859 (max. 10000000)
+ 212 PDF objects out of 1000 (max. 8388607)
+ 40 named destinations out of 1000 (max. 500000)
+ 28761 words of extra memory for PDF output out of 29859 (max. 10000000)
 

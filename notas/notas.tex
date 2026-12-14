@@ -121,6 +121,78 @@ régimen de escalas o acoplamientos en que puede utilizarse. Las convenciones
 y las hipótesis comunes se declararán una sola vez; las condiciones
 adicionales se indicarán junto al resultado que las necesite.
 
+\chapter{Preliminares: mecánica clásica}
+
+\section{Formulación lagrangiana}
+
+Supongamos que tenemos un sistema con $N$ coordenadas representado como $\mathbf{q}(t) = (q_1(t), \ldots, q_N(t))$ que satisface la segunda ley de Newton
+\begin{equation}\label{eq:newton2}
+\ddot{\mathbf{q}}(t) = \mathbf{F}(\mathbf{q}(t)).
+\end{equation}
+Y ahora supongamos que $\mathbf{F}(\cdot)$ es el gradiente de cierta función $U(\cdot)$. Entonces, a partir de (\ref{eq:newton2}) tenemos que para funciones $\varphi_i(\cdot)$ que se anulen en $t_0$ y $t_1$ se cumple
+\[
+0 = \int_{t_0}^{t_1} \big(\ddot{q_i}(t) - F_i(\mathbf{q}(t)) \big ) \varphi_i(t) dt = \int_{t_0}^{t_1} \Big(-\dot{q_i}(t) \dot\varphi_i(t) - F_i(\mathbf{q}(t)) \varphi_i(t) \Big ) dt,
+\]
+de donde tenemos que
+\[
+\delta S(\mathbf{q}) = 0
+\]
+siendo
+\begin{equation}\label{eq:accion}
+ S(\mathbf{q}) = \int_{t_0}^{t_1} L(\mathbf{q}(t),\dot{\mathbf{q}}(t))dt
+\end{equation}
+la acción y 
+\[
+ L(\mathbf{q},\dot{\mathbf{q}}) = \frac{1}{2} \dot{\mathbf{q}}\cdot\dot{\mathbf{q}} - U(\mathbf{q}).
+\]
+En general, la solución al problema variacional de minimizar $S(\mathbf{q})$ viene dada por las ecuaciones de Euler-Lagrange
+\[
+\frac{d}{dt}\frac{\partial L}{\partial \dot q_i} = \frac{\partial L}{\partial q_i}.
+\]
+
+Una ventaja de esta formulación es que se puede extender fácilmente a sistemas ligados. Supongamos que el sistema está restringido a la región en la que 
+\begin{equation}\label{eq:ligadura}
+\mathbf{g}(\mathbf{q})=0
+\end{equation}
+y llamamos $\mathbf{N}$ a las fuerzas que mantienen el sistema dentro de esa región. Entonces la ley de Newton toma la forma
+\begin{equation}\label{eq:newton2_lig}
+\ddot{\mathbf{q}}(t) = \mathbf{F}(\mathbf{q}(t)) + \mathbf{N}(\mathbf{q}(t)),
+\end{equation}
+donde $\mathbf{F}$ representa el resto de las fuerzas. Además de (\ref{eq:ligadura}) y (\ref{eq:newton2_lig}), tenemos que las fuerzas de ligadura actúan siempre en la dirección normal, luego para todo $i$
+\begin{equation}\label{eq:ortogonalidad}
+\mathbf{N} \cdot \nabla g_i = 0.
+\end{equation}
+Estas relaciones conjuntamente definen la condición de primer orden de optimalidad del problema de minimización de la acción $S$ con la restricción $\mathbf{g}(\mathbf{q})=0$.
+
+\section{Formulación hamiltoniana}
+
+Vamos a ahora a construir la función hamiltoniana a partir de la lagrangiana mediante la transformación de Legendre. El primer paso es definir los momentos
+\[
+p_i:= \frac{\partial L}{\partial \dot q_i}.
+\]
+En estas relaciones podemos despejar los $\dot q_i$ en función de los $p_i$ y $q_i$ y definir
+\[
+H = \sum_i p_i q_i - L
+\]
+entendido como función de $p_i$ y $q_i$, pero no de  $\dot q_i$. El paso de $L$ a $H$ es la transformadad de Legendre. Una vez construido el hamiltoniano, las ecuaciones de Euler-Lagrange equivalen a 
+\begin{eqnarray}\label{eq:eq_hamilton_q}
+\frac{d q_i}{d t} & = & \frac{\partial H}{\partial p_i} \\ \label{eq:eq_hamilton_p}
+\frac{d p_i}{d t} & = & - \frac{\partial H}{\partial q_i}
+\end{eqnarray}
+
+Supongamos que $F$ es un funcional definido en $q_i$ y $p_i$. Su variación con el tiempo cumple
+\[
+\frac{d F}{d t} = \sum_i \Bigg \{ \frac{\partial F}{\partial q_i}\frac{\partial H}{\partial p_i} -\frac{\partial F}{\partial p_i}\frac{\partial H}{\partial q_i} \Bigg \}.
+\]
+Denotamos esta operación como $\{F, H\}$ y podemos considerarla para dos operadores cualesquiera $F$ y $G$. Estos son los llamados corchetes de Poisson.
+
+Ahora vamos a considerar la expresión de (\ref{eq:accion}) pero como función de los extremos $(t_0, \mathbf{q}_0)$ y $(t_1, \mathbf{q}_1)$, es decir
+\[
+S(t_0, \mathbf{q}_0; t_1, \mathbf{q}_1) : = \int_{t_0}^{t_1} L(\mathbf{q}(t),\dot{\mathbf{q}}(t))dt
+\]
+siendo $\mathbf{q}(\cdot)$ tal que $\mathbf{q}(t_0) =  \mathbf{q}_0$ y $\mathbf{q}(t_1) = \mathbf{q}_1$. 
+
+
 \chapter{Preliminares: teoría clásica de campos}
 
 Vamos a construir nuestras teorías en el espacio de Minkowski con un tensor métrico $g_{\mu\nu}$ de signatura $(-,+,+,+)$.
